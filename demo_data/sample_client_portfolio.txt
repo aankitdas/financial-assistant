@@ -1,0 +1,13 @@
+Client: Jane Doe
+Profile: Moderate risk tolerance, 12-year horizon, liquidity need in 18 months for home renovation.
+Portfolio snapshot:
+- 48% US large cap equity ETF
+- 22% technology growth stocks
+- 10% international developed equity
+- 8% high-yield corporate bond fund
+- 7% municipal bond ladder
+- 5% cash
+Notes:
+- Two largest single-stock positions are each above 6% of total portfolio.
+- Client asked about downside protection but wants long-term growth.
+- Existing exposure to high-yield credit may increase drawdown risk in stress scenarios.
